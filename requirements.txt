@@ -1,0 +1,11 @@
+# PyTorch CPU-only (sin GPU): las versiones +cpu solo están en este índice.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+easyocr==1.7.2
+opencv-python-headless==5.1.0.95
+streamlit==1.68.0
+sympy==1.14.0
+Pillow==13.0.0
+pytest==9.2.0
