@@ -27,9 +27,11 @@ reglas de desarrollo en `AGENTS.md`.
 | `tests/` | Pruebas automatizadas por módulo. |
 | `test_images/` | Imágenes de prueba autorizadas. |
 
-Estado: Fase 1 (estructura inicial y entorno reproducible) y Fase 2
-(`image_processor.py`: validación, grises, reducción de ruido y contraste)
-completadas. Los módulos restantes se implementarán en las fases siguientes.
+Estado: Fase 1 (estructura inicial y entorno reproducible), Fase 2
+(`image_processor.py`: validación, grises, reducción de ruido y contraste) y
+Fase 3 (`ocr_engine.py`: reconocimiento EasyOCR con confianza y
+normalización de símbolos) completadas. Los módulos restantes se
+implementarán en las fases siguientes.
 
 ## Requisitos
 
