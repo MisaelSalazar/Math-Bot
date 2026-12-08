@@ -27,8 +27,9 @@ reglas de desarrollo en `AGENTS.md`.
 | `tests/` | Pruebas automatizadas por módulo. |
 | `test_images/` | Imágenes de prueba autorizadas. |
 
-Estado: Fase 1 completada (estructura inicial y entorno reproducible). La
-lógica de los módulos se implementará en las fases siguientes.
+Estado: Fase 1 (estructura inicial y entorno reproducible) y Fase 2
+(`image_processor.py`: validación, grises, reducción de ruido y contraste)
+completadas. Los módulos restantes se implementarán en las fases siguientes.
 
 ## Requisitos
 
