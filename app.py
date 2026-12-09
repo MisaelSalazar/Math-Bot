@@ -98,8 +98,8 @@ def _resolve_confirmed_expression() -> None:
 
 def main() -> None:
     """Muestra la interfaz completa de MathVision."""
-    st.set_page_config(page_title="MathVision", layout="centered")
-    st.title("MathVision")
+    st.set_page_config(page_title="Solucionador", layout="centered")
+    st.title("Solucionador matemático mediante visión artificial")
     st.write(
         "Sube una imagen con una operación matemática. La aplicación la "
         "preprocesará, reconocerá la expresión y la resolverá después de "
