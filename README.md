@@ -28,10 +28,11 @@ reglas de desarrollo en `AGENTS.md`.
 | `test_images/` | Imágenes de prueba autorizadas. |
 
 Estado: Fase 1 (estructura inicial y entorno reproducible), Fase 2
-(`image_processor.py`: validación, grises, reducción de ruido y contraste) y
+(`image_processor.py`: validación, grises, reducción de ruido y contraste),
 Fase 3 (`ocr_engine.py`: reconocimiento EasyOCR con confianza y
-normalización de símbolos) completadas. Los módulos restantes se
-implementarán en las fases siguientes.
+normalización de símbolos) y Fase 4 (`math_solver.py`: validación con lista
+permitida y resolución segura con SymPy) completadas. Falta la interfaz
+(`app.py`, Fase 5).
 
 ## Requisitos
 
